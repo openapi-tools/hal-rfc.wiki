@@ -1,1 +1,1 @@
-Welcome to the hal-rfc wiki!
+A fork of the HAL specification - please see the explanation of the purpose.
